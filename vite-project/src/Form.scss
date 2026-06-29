@@ -1,0 +1,121 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.mainBox {
+  display: flex;
+  align-items: start;
+  gap: 20px;
+
+  table {
+    width: 30%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+
+    thead {
+      background: #4f46e5;
+
+      th {
+        padding: 16px;
+        text-align: left;
+        color: white;
+        font-size: 16px;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+      }
+    }
+
+    tbody {
+      tr {
+        transition: 0.3s;
+
+        &:nth-child(even) {
+          background: #f8fafc;
+        }
+
+        &:hover {
+          background: #eef2ff;
+        }
+
+        td {
+          padding: 14px 16px;
+          border-bottom: 1px solid #e5e7eb;
+          color: #374151;
+          font-size: 15px;
+        }
+      }
+    }
+  }
+}
+.container {
+  width: 80%;
+  height: 100vh;
+  display: flex;
+  .left {
+    width: 70%;
+    background-image: url("./images/Screenshot\ 2026-06-25\ 105037.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+  }
+  .right {
+    width: 30%;
+    height: 100vh;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0.3rem;
+
+    .box {
+      width: 100%;
+      display: flex;
+      flex-wrap: wrap;
+      flex-direction: column;
+      gap: 0.5rem;
+      input {
+        padding: 0.5rem;
+        outline: none;
+      }
+    }
+    .box-2 {
+      display: flex;
+      flex-wrap: wrap;
+      flex-direction: row;
+      align-items: center;
+    }
+    .box-3 {
+      width: 100%;
+      display: flex;
+      flex-direction: row;
+      justify-content: space-around;
+
+      .button-1 {
+        width: 50%;
+        button {
+          width: 100%;
+          cursor: pointer;
+          background-color: pink;
+          border: none;
+          border-radius: 1rem;
+          padding: 0.5rem;
+          color: white;
+        }
+      }
+      .button-2 {
+        button {
+          width: 100%;
+          cursor: pointer;
+          border: none;
+          padding: 0.5rem;
+          background-color: white;
+        }
+      }
+    }
+  }
+}
